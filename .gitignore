@@ -1,0 +1,7 @@
+build/
+flashkv_server
+flashkv_tests
+flashkv_bench
+*.wal
+*.tmp
+.DS_Store
